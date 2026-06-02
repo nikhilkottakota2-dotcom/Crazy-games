@@ -1,0 +1,21 @@
+#include<stdio.h>
+#include<stdlib.h>
+#include<time.h>
+int main(){
+	int num,guess;
+	srand(time(0));
+	num = rand()%100+1;
+	do{
+		printf("Enter the number between 1 and 100:");
+		scanf("%d",&guess);
+		if(guess > num){
+			printf("The original number is lesser then the guesed number\n");
+		}
+		else if(guess < num){
+			printf("The original number is greater then the guessed number\n");
+		}
+		else{
+			printf("The Orginal is matched with the guessed number\n");
+		}
+	}while(guess != num);
+}
