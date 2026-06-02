@@ -1,0 +1,26 @@
+#include<stdio.h>
+#include<stdlib.h>
+#include<time.h>
+int main(){
+	srand(time(0));
+	int random = rand()%3+1;
+	int input;
+	printf("Enter the \n");
+	printf("1: rock\n");
+	printf("2:Scissor\n");
+	printf("3: Paper\n");
+	printf("Enter the number:");
+	scanf("%d",&input);
+	if(input == random){
+		printf("Match draw\n");
+	}
+	else if((input == 1&& random == 2)||
+			(input == 2&& random == 3)||
+			(input == 3&& random == 1)
+			){
+				printf("You won the game");
+			}
+	else{
+		printf("Computer won the game");
+	}
+}
